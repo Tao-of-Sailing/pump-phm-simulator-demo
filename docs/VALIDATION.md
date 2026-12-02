@@ -34,11 +34,20 @@
 - **桌面端布局（`1920×1080` 与 `1440×900`）：** 顶栏单行对齐，品牌徽章图标与 `航道 Tao.S` 链接完整显示，三维 `<canvas>` 正常渲染，横向溢出 0。
 - **手机端布局（`375×900`，三档字号）：** 首轮测试在 `large` 字号下发现顶栏 `.ss-brand-link` 与 `.ss-title-tools` 重叠 `17.1 px`；已通过 `styles/showroom.css` 弹性换行与 `order: -1` 修复并复测通过——`standard`、`larger`、`large` 三档均无重叠、无遮挡、无横向溢出。
 - **核心交互与科学口径复核：** 暂停时出口压力波形静止（`压力待播`），播放时以 1/500 慢放（`压力慢放`），暂停即止；四工况（`healthy`、`valve`、`compound`、`cavitation`）KPI 与画面正常切换；时间轴 `600 h`（10 条报警）回退至 `200 h`（0 条）过滤正常；视角、透明度、爆炸、定位部件、主轴观看旋转与「关于与许可」抽屉链接均正常展开点击。
-- **更新截图与预推送审计：** 已重新生成并目视核验 [桌面图](demo-desktop.png)、[严重状态图](demo-critical.png) 与 [手机大字图](demo-mobile.png)；`audit_repo.py` 扫描 31 个文件（5 个 Markdown），0 警告、0 错误。
+- **更新截图与预推送审计：** 已重新生成并目视核验中英文独立截图与演示动图：[英文桌面](demo-desktop-en.png)、[中文桌面](demo-desktop-zh.png)、[英文严重状态](demo-critical-en.png)、[中文严重状态](demo-critical-zh.png)、[英文手机大字](demo-mobile-en.png)、[中文手机大字](demo-mobile-zh.png)、[英文动图](demo-hero-en.gif)（1.93 MB）与[中文动图](demo-hero-zh.gif)（1.93 MB）；`scripts/verify.py` 扫描 27 个必备文件与 27 个文本文件（5 个 Markdown）0 错误；`audit_repo.py` 0 警告、0 错误。
 
 ---
 
-## 3. 本轮线上 GitHub Pages 实测（2026-12-02）
+## 3. 本轮双语、微引导与深链本地复验（2026-12-02）
+
+- **纯英文与纯中文界面实测（本地 Chrome CDP，`en.html?guide=0` / `zh.html?guide=0`）：**
+  - `en.html` 在 `1920×1080` 与 `375×900`（`Std` / `Lg` / `XL` 三档字号）下均无横向溢出、无顶栏重叠，可见界面仅在语言切换按钮保留 `中文` 字样，其余全部为纯英文；
+  - `zh.html` 在 `1920×1080` 与 `375×900`（`标准` / `较大` / `大字` 三档字号）下均无横向溢出、无顶栏重叠；
+  - 已构建 `scripts/verify.py`（纯 Python 3 标准库），支持外部开发者在干净克隆中直接复验必备文件、BOM、相对链接、Open Graph 标签与路径卫生。
+
+---
+
+## 4. 本轮线上 GitHub Pages 实测（2026-12-02）
 
 - **线上地址：** `https://tao-of-sailing.github.io/pump-phm-simulator-demo/`（`main` 分支根目录 `/` 发布，`https_enforced: true`）。
 - **资源加载与控制台：** 29 次请求覆盖 14 个独立相对路径资源（`./vendor/three.module.js`、`./vendor/OrbitControls.js`、`./vendor/Reflector.js`、`./assets/studio-background.png`、`./assets/brand/logo-icon-inverse.svg`、`./assets/brand/logo-icon.svg`、`./styles/base.css`、`./styles/showroom.css`、`./src/*.js`），全部 `200 OK`，失败请求 0，外网请求 0，控制台错误 0。
@@ -52,7 +61,7 @@
 
 ---
 
-## 4. 启动器检查与未验证项
+## 5. 启动器检查与未验证项
 
 - **已检查启动器：** `start-macos.command` 已通过 bash 语法检查与本机实测；`launch.py` 仅使用 Python 3 标准库绑定 `127.0.0.1`；`start-windows.bat` 已通过静态编码检查（纯 ASCII、CRLF 换行、相对路径）。
 - **未验证项：**
