@@ -16,15 +16,20 @@
 
 ---
 
-## 2. 文档落款引用字体轮廓（SIL OFL 1.1）
+## 2. 文档横幅与落款引用字体（SIL OFL 1.1）
 
-README 底部统一品牌落款中引用的「航道 Tao.S」签名矢量图（托管于 `Tao-of-Sailing/Tao-of-Sailing`）包含以下开源字体描摹轮廓：
+README 顶部亮/暗横幅与底部统一品牌落款（托管于 `Tao-of-Sailing/Tao-of-Sailing`）使用并包含以下开源字体及描摹轮廓：
 
 - **Kaiyuan Small Seal Font（开元小篆）**
   - 上游仓库：[frankslin/kaiyuan-small-seal-font](https://github.com/frankslin/kaiyuan-small-seal-font)
   - 许可：**SIL Open Font License 1.1 (OFL-1.1)**
   - 底本来源：清同治十二年陈昌治刻本《说文解字》（1873 公版描摹）
   - 使用字形：`U+3E897`（𣃚，「航」之本字）、`U+3D55D`（道）
+- **横幅静态渲染开源字体（均遵循 SIL OFL 1.1）：**
+  - **LXGW WenKai（霞鹜文楷）**：[lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai)（静态横幅后备匹配系统楷体渲染）
+  - **Source Sans 3**：[adobe-fonts/source-sans](https://github.com/adobe-fonts/source-sans)
+  - **Noto Sans SC**：[notofonts/noto-cjk](https://github.com/notofonts/noto-cjk)
+  - **Source Code Pro**：[adobe-fonts/source-code-pro](https://github.com/adobe-fonts/source-code-pro)
 
 ---
 

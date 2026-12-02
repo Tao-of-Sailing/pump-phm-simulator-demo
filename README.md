@@ -1,17 +1,25 @@
-<p align="right">
-  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/banners/banner-pump-phm-simulator-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/banners/banner-pump-phm-simulator-light.png" />
+    <img alt="pump-phm-simulator-demo · 航道 Tao.S" src="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/banners/banner-pump-phm-simulator-light.png" width="100%" />
+  </picture>
 </p>
 
-# Axial Piston Pump · Full-Life PHM Interactive Simulator
+# pump-phm-simulator-demo
+
+**A self-contained, pure-static WebGL2 interactive 3D teaching simulator for axial piston pump wear, cavitation coupling, and PHM.**
+
+Explore four synthetic degradation scenarios, live KPIs, wear coloration, waveform phase control, and time-filtered alarms directly in your browser — **[Launch Live Demo on GitHub Pages](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)** *(zero install, pure client-side execution)*.
 
 [![航道 Tao.S](https://img.shields.io/badge/%E8%88%AA%E9%81%93-Tao.S-C88A3B?style=flat-square&labelColor=1D2F38)](https://github.com/Tao-of-Sailing)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-586B72?style=flat-square&labelColor=1D2F38)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-5C95A8?style=flat-square&labelColor=1D2F38)](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)
 [![Static WebGL2](https://img.shields.io/badge/Runtime-Pure_Static_WebGL2-5C95A8?style=flat-square&labelColor=1D2F38)](#local-quickstart)
 
-**A self-contained, pure-static WebGL2 interactive 3D teaching simulator for axial piston pump wear, cavitation coupling, and Prognostics and Health Management (PHM).**
+**English** | [简体中文](README.zh-CN.md)
 
-- **Live Online Demo:** **[https://tao-of-sailing.github.io/pump-phm-simulator-demo/](https://tao-of-Sailing.github.io/pump-phm-simulator-demo/)** *(GitHub Pages — zero install, pure client-side execution)*
+---
 
 ![Axial Piston Pump PHM Interactive Simulator Desktop View](docs/demo-desktop.png)
 
@@ -186,12 +194,12 @@ This repository deploys directly from the `main` branch root `/` on GitHub Pages
       </a>
       &nbsp;<strong>航道 Tao.S</strong> · 顺风轻舵，自然而为。 · <em>Light on the helm, moving with the wind.</em>
     </td>
-    <td align="right" valign="middle" width="200">
+    <td align="right" valign="middle" width="210">
       <a href="https://github.com/Tao-of-Sailing">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-inverse.svg" />
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-primary.svg" />
-          <img alt="Tao.S 航道签名" src="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-primary.svg" width="172" />
+          <img alt="Tao.S 航道签名" src="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-primary.svg" width="184" />
         </picture>
       </a>
     </td>

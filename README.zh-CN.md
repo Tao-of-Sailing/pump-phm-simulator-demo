@@ -1,17 +1,25 @@
-<p align="right">
-  <a href="./README.md">English</a> · <strong>简体中文</strong>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/banners/banner-pump-phm-simulator-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/banners/banner-pump-phm-simulator-light.png" />
+    <img alt="pump-phm-simulator-demo · 航道 Tao.S" src="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/banners/banner-pump-phm-simulator-light.png" width="100%" />
+  </picture>
 </p>
 
-# 轴向柱塞泵 · 仿真全寿命交互演示
+# pump-phm-simulator-demo
+
+**纯静态 WebGL2 三维轴向柱塞泵全寿命退化与健康管理（PHM）教学仿真展台。**
+
+所有运行资源位于本目录，无需构建、无需安装前端依赖、无需云端 API，支持本地启动或直接访问——**[打开 GitHub Pages 在线演示](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)**。
 
 [![航道 Tao.S](https://img.shields.io/badge/%E8%88%AA%E9%81%93-Tao.S-C88A3B?style=flat-square&labelColor=1D2F38)](https://github.com/Tao-of-Sailing)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-586B72?style=flat-square&labelColor=1D2F38)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-5C95A8?style=flat-square&labelColor=1D2F38)](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)
 [![Static WebGL2](https://img.shields.io/badge/Runtime-Pure_Static_WebGL2-5C95A8?style=flat-square&labelColor=1D2F38)](#本地启动)
 
-**面向教学与概念演示的纯静态 WebGL2 三维轴向柱塞泵退化与健康管理（PHM）仿真展台。所有运行资源位于本目录，无需构建、无需安装前端依赖、无需云端 API。**
+[English](README.md) | **简体中文**
 
-- **在线演示（GitHub Pages）：** **[https://tao-of-sailing.github.io/pump-phm-simulator-demo/](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)**
+---
 
 ![桌面端仿真演示界面](docs/demo-desktop.png)
 
@@ -186,12 +194,12 @@ pump-phm-simulator-demo/
       </a>
       &nbsp;<strong>航道 Tao.S</strong> · 顺风轻舵，自然而为。 · <em>Light on the helm, moving with the wind.</em>
     </td>
-    <td align="right" valign="middle" width="200">
+    <td align="right" valign="middle" width="210">
       <a href="https://github.com/Tao-of-Sailing">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-inverse.svg" />
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-primary.svg" />
-          <img alt="Tao.S 航道签名" src="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-primary.svg" width="172" />
+          <img alt="Tao.S 航道签名" src="https://raw.githubusercontent.com/Tao-of-Sailing/Tao-of-Sailing/main/assets/signature/signature-primary.svg" width="184" />
         </picture>
       </a>
     </td>
