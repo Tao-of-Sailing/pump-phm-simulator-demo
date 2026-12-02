@@ -116,8 +116,8 @@ We explicitly separate historical local delivery checks from current-round verif
 | Scope | Environment | Status & Notes |
 | --- | --- | --- |
 | **Historical Local Baseline** (pre-branding handoff, 2026-12-02) | Local macOS Chrome 158 + Python Playwright | **110 assertions, 15 viewport/font layouts passed** (0 console/HTTP errors, 0 external requests, subpath simulation). See [docs/VALIDATION.md](docs/VALIDATION.md). |
-| **Current Round Local & Pre-Push Audit** | macOS static server + subpath simulation + `audit_repo.py` | Updated after brand integration and Apache-2.0 licensing (details in [docs/VALIDATION.md](docs/VALIDATION.md)). |
-| **Live GitHub Pages Subpath** | `https://tao-of-sailing.github.io/pump-phm-simulator-demo/` | Verified after deployment in [docs/VALIDATION.md](docs/VALIDATION.md). |
+| **Current Round Local & Pre-Push Audit** (2026-12-02) | macOS static server + subpath simulation (`/pump-phm-simulator-demo/`) + `audit_repo.py` | **Passed** after brand UI & Apache-2.0 updates (0 console/HTTP/external errors; fixed mobile `large`-font header overlap; 31 files, 0 audit warnings/errors). See [docs/VALIDATION.md](docs/VALIDATION.md). |
+| **Live GitHub Pages Subpath** (2026-12-02) | `https://tao-of-sailing.github.io/pump-phm-simulator-demo/` (webview browser) | **Passed**: 14 unique local subpath assets `200 OK`, 0 external requests, 0 console errors; desktop `1920×1080` & mobile `375×900` (`standard`/`larger`/`large`) 0 overflow; 4 scenarios, play/pause waveform rule, 3D controls, drawer links, and `600 h -> 200 h` alarm rewind verified. Fullscreen button clicked cleanly without error (embedded webview did not enter OS fullscreen). |
 | **Windows Double-Click Launcher (`start-windows.bat`)** | Windows 10/11 hardware | **Script-compatible by static review (CRLF, ASCII); untested on real Windows hardware.** |
 | **Other Browsers & Devices** | Safari, Firefox, physical mobile phones, conference screens, custom domains | **Untested.** |
 

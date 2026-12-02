@@ -116,8 +116,8 @@ python launch.py --port 8768
 | 验证范围 | 测试环境 | 结果与说明 |
 | --- | --- | --- |
 | **历史本地交付基线**（品牌与发布改造前，2026-12-02） | 本机 Chrome 158 + Python Playwright | **110 项断言、15 组视口/字号布局通过**（0 控制台/HTTP 错误，0 外网请求，含仓库子路径模拟）。详见 [docs/VALIDATION.md](docs/VALIDATION.md)。 |
-| **本轮本地复验与预推送审计** | 本机静态服务 + 子路径模拟 + `audit_repo.py` | 在完成品牌接入、Apache-2.0 许可与文档更新后执行并记录于 [docs/VALIDATION.md](docs/VALIDATION.md)。 |
-| **真实 GitHub Pages 线上地址** | `https://tao-of-sailing.github.io/pump-phm-simulator-demo/` | 部署后在真实线上页面实测并记录于 [docs/VALIDATION.md](docs/VALIDATION.md)。 |
+| **本轮本地复验与预推送审计**（2026-12-02） | 本机静态服务 + 子路径模拟（`/pump-phm-simulator-demo/`）+ `audit_repo.py` | **已通过**（品牌接入与 Apache-2.0 改造后 0 控制台/HTTP/外网请求错误；已修复手机端大字顶栏换行重叠；31 个文件 0 警告 0 错误）。详见 [docs/VALIDATION.md](docs/VALIDATION.md)。 |
+| **真实 GitHub Pages 线上地址**（2026-12-02） | `https://tao-of-sailing.github.io/pump-phm-simulator-demo/`（webview 浏览器实测） | **已通过**：14 个本地子路径资源全部 `200 OK`，0 外网请求，0 控制台错误；`1920×1080` 与 `375×900`（三档字号）0 横向溢出；四工况、播放/暂停压力规则、3D 交互、抽屉「关于与许可」与 `600 h -> 200 h` 报警回退均实测通过（全屏按钮点击无报错，受宿主 webview 限制未切出系统全屏）。 |
 | **Windows 双击启动器（`start-windows.bat`）** | Windows 10/11 实体机 | **已通过静态编码检查（CRLF、纯 ASCII、相对路径）；尚未在 Windows 实体机运行。** |
 | **其余浏览器与终端** | Safari、Firefox、实体手机、实体会议屏、个人自定义域名 | **尚未实测。** |
 
