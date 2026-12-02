@@ -1,0 +1,8 @@
+/* 独立字号与基础样式，不依赖原站。 */
+:root{--font-body:16px;--font-ui:14px;--reading-scale:1;--font-heading:20px;--reading-font:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:var(--font-body)}
+:root[data-reading-size="larger"]{--font-body:18px;--font-ui:16px;--reading-scale:1.125;--font-heading:22.5px}
+:root[data-reading-size="large"]{--font-body:20px;--font-ui:18px;--reading-scale:1.25;--font-heading:25px}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#111e2a;color:#edf3f8;font-family:var(--reading-font);font-size:var(--font-body);line-height:1.65}
+main,section,article,aside{min-width:0}h1,h2,h3,h4{line-height:1.4;margin:0}p{line-height:1.75;margin:8px 0}
+small,button,input,select,summary{font-size:var(--font-ui)}button,input,select{font-family:inherit}button{cursor:pointer}canvas{display:block;width:100%;height:100%}a{color:#b6e9f5}p,dd{overflow-wrap:anywhere}

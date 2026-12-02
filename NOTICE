@@ -1,0 +1,19 @@
+Axial Piston Pump · Full-Life PHM Interactive Simulator (pump-phm-simulator-demo)
+Copyright 2026 Tao-of-Sailing (航道 Tao.S)
+
+This product includes original source code, procedural 3D geometry,
+teaching simulation engine, documentation, and original artwork authored
+for Tao-of-Sailing (航道 Tao.S) and licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+This product bundles and references third-party components that remain
+under their respective original licenses (see THIRD_PARTY_NOTICES.md):
+
+1. Three.js (r170), OrbitControls, and Reflector
+   Copyright © 2010-2024 three.js authors
+   Licensed under the MIT License (see vendor/THREE-LICENSE.txt).
+
+2. Kaiyuan Small Seal Font (开元小篆) outlined seal glyphs (U+3E897, U+3D55D)
+   Referenced in the README signature footer via Tao-of-Sailing/Tao-of-Sailing
+   Upstream: https://github.com/frankslin/kaiyuan-small-seal-font
+   Licensed under SIL Open Font License 1.1 (OFL-1.1).
