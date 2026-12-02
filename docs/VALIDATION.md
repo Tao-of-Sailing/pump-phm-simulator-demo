@@ -47,17 +47,19 @@
 
 ---
 
-## 4. 本轮线上 GitHub Pages 实测（2026-12-02）
+## 4. 本轮线上 GitHub Pages 双语与深链实测（2026-12-02）
 
-- **线上地址：** `https://tao-of-sailing.github.io/pump-phm-simulator-demo/`（`main` 分支根目录 `/` 发布，`https_enforced: true`）。
-- **资源加载与控制台：** 29 次请求覆盖 14 个独立相对路径资源（`./vendor/three.module.js`、`./vendor/OrbitControls.js`、`./vendor/Reflector.js`、`./assets/studio-background.png`、`./assets/brand/logo-icon-inverse.svg`、`./assets/brand/logo-icon.svg`、`./styles/base.css`、`./styles/showroom.css`、`./src/*.js`），全部 `200 OK`，失败请求 0，外网请求 0，控制台错误 0。
-- **布局与字号：** 桌面端 `1920×1080` 与手机端 `375×900`（`标准`／`较大`／`大字` 三档）均无横向溢出；手机端顶栏标题位于第 1 行、品牌标识位于第 2 行，较大与大字模式下工具栏自动换行至第 3 行且零重叠。
-- **交互复核：**
-  - 四工况（`healthy` / `valve` / `compound` / `cavitation`）于 420 h 均正常切换并更新四 KPI 与报警计数（0 / 1 / 5 / 6 条）；
-  - 压力波形初始与暂停时保持静止（`压力待播`），主播放时按 1/500 慢放（`压力慢放`），`压力定格` 开关不越过主播放；
-  - 视角切换、透明度、爆炸装配、定位部件、画布拖动/滚轮、空间标注、主轴观看旋转与「关于与许可」抽屉链接均正常；
-  - 报警回退：`compound` 600 h（10 条）回退至 200 h（0 条）即时清除未来事件；
-  - 全屏按钮点击无 JS 错误（内嵌 webview 宿主的 `fullscreen` 状态受宿主窗口限制，未展开系统全屏层）。
+- **线上入口：**
+  - 英文入口：`https://tao-of-sailing.github.io/pump-phm-simulator-demo/en.html`（`HTTP 200`）
+  - 中文入口：`https://tao-of-sailing.github.io/pump-phm-simulator-demo/zh.html`（`HTTP 200`）
+  - 场景直达示例：`https://tao-of-sailing.github.io/pump-phm-simulator-demo/en.html?scenario=cavitation&t=560`（`HTTP 200`）
+- **资源加载与控制台：** 全程 0 控制台错误、0 失败请求、0 外部请求（全部资源加载自 `https://tao-of-sailing.github.io/pump-phm-simulator-demo/`）。
+- **纯英文与纯中文界面：** `en.html` 可见界面仅语言切换按钮显示 `中文`，其余全为纯英文；`zh.html` 完整展示中文界面；点击顶栏 `#ssLang` 可在 `valve` 工况 `300 h` 状态下无损互切且不重置工况与时刻。
+- **布局与三档字号：** `en.html` 与 `zh.html` 在 `1920×1080` 与 `375×900` 下的 `标准/Std`、`较大/Lg`、`大字/XL` 三档字号均 0 横向溢出、0 顶栏重叠。
+- **微引导、深链与核心交互：**
+  - 首次访问可见画布底部三步微引导（`#ssGuide`），点击关闭按钮 `#ssGuideClose` 后隐藏并写入持久化标记；
+  - 出口压力波形保持暂停静止（`Pressure Idle`）、主播放 1/500 慢放（`Pressure 1/500×`）、再暂停静止；
+  - 四工况（`healthy` / `valve` / `compound` / `cavitation`）、报警回退（`compound` `600 h` 10 条回退至 `200 h` 0 条）、抽屉 `#ssCopyLink`（「Copy Scene Link」→「Scene Link Copied」）与直达链接 `?scenario=cavitation&t=560`（直接进入严重报警与红光边界）均实测通过。
 
 ---
 
